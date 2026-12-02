@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="22" fill="#100804" />
+  <circle cx="50" cy="50" r="38" fill="none" stroke="url(#gold1)" stroke-width="3" stroke-dasharray="10 4"/>
+  <text x="44" y="66" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="bold" fill="url(#gold2)" text-anchor="middle">30</text>
+  <text x="76" y="44" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#be752a" text-anchor="middle">TH</text>
+  <defs>
+    <linearGradient id="gold1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd700" />
+      <stop offset="50%" stop-color="#be752a" />
+      <stop offset="100%" stop-color="#693d12" />
+    </linearGradient>
+    <linearGradient id="gold2" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37" />
+      <stop offset="100%" stop-color="#ffdf73" />
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,260 @@
+{
+  "maxTickets": 520,
+  "deadline": "2026-09-20T23:59:00.000Z",
+  "doorsOpenTime": "05:00 PM CAT",
+  "programStartTime": "06:00 PM CAT",
+  "systemLogs": [
+    {
+      "message": "Deadline updated to 2026-09-20T23:59:00.000Z",
+      "timestamp": "2026-07-13T10:48:57.459Z",
+      "type": "deadline_update"
+    },
+    {
+      "type": "settings_update",
+      "timestamp": "2026-07-13T13:05:12.004Z",
+      "message": "WhatsApp link updated"
+    },
+    {
+      "timestamp": "2026-07-13T13:05:12.004Z",
+      "message": "Capacity updated to 50",
+      "type": "capacity_update"
+    },
+    {
+      "message": "WhatsApp link updated",
+      "type": "settings_update",
+      "timestamp": "2026-07-13T13:06:33.295Z"
+    },
+    {
+      "message": "WhatsApp link updated",
+      "timestamp": "2026-07-13T13:29:18.859Z",
+      "type": "settings_update"
+    },
+    {
+      "timestamp": "2026-07-13T13:29:47.890Z",
+      "message": "WhatsApp link updated",
+      "type": "settings_update"
+    },
+    {
+      "message": "WhatsApp link updated",
+      "type": "settings_update",
+      "timestamp": "2026-07-13T14:40:07.870Z"
+    },
+    {
+      "timestamp": "2026-07-13T14:40:07.870Z",
+      "message": "Capacity updated to 510",
+      "type": "capacity_update"
+    },
+    {
+      "type": "capacity_update",
+      "timestamp": "2026-07-13T14:40:22.405Z",
+      "message": "Capacity updated to 512"
+    },
+    {
+      "timestamp": "2026-07-14T05:51:35.921Z",
+      "message": "WhatsApp link updated",
+      "type": "settings_update"
+    },
+    {
+      "timestamp": "2026-07-14T06:21:10.838Z",
+      "type": "capacity_update",
+      "message": "Capacity updated to 100"
+    },
+    {
+      "message": "Capacity updated to 20",
+      "type": "capacity_update",
+      "timestamp": "2026-07-14T06:31:07.619Z"
+    },
+    {
+      "timestamp": "2026-07-14T06:32:19.837Z",
+      "type": "capacity_update",
+      "message": "Capacity updated to 5"
+    },
+    {
+      "message": "Capacity updated to 6",
+      "timestamp": "2026-07-14T06:32:34.962Z",
+      "type": "capacity_update"
+    },
+    {
+      "message": "Capacity updated to 512",
+      "timestamp": "2026-07-14T06:52:00.096Z",
+      "type": "capacity_update"
+    },
+    {
+      "timestamp": "2026-07-14T07:31:17.523Z",
+      "message": "Capacity updated to 6",
+      "type": "capacity_update"
+    },
+    {
+      "timestamp": "2026-07-14T09:51:35.070Z",
+      "message": "Capacity updated to 512",
+      "type": "capacity_update"
+    },
+    {
+      "message": "Registrations closed",
+      "type": "settings_update",
+      "timestamp": "2026-07-14T09:52:02.840Z"
+    },
+    {
+      "message": "Registrations opened",
+      "type": "settings_update",
+      "timestamp": "2026-07-14T13:35:28.714Z"
+    },
+    {
+      "message": "WhatsApp link updated",
+      "type": "settings_update",
+      "timestamp": "2026-07-14T13:48:22.767Z"
+    },
+    {
+      "type": "settings_update",
+      "message": "WhatsApp link updated",
+      "timestamp": "2026-07-14T13:49:42.926Z"
+    },
+    {
+      "message": "WhatsApp link updated",
+      "timestamp": "2026-07-14T14:17:22.427Z",
+      "type": "settings_update"
+    },
+    {
+      "message": "WhatsApp link updated",
+      "timestamp": "2026-07-14T14:40:50.822Z",
+      "type": "settings_update"
+    },
+    {
+      "type": "settings_update",
+      "timestamp": "2026-07-14T16:40:52.787Z",
+      "message": "WhatsApp link updated"
+    },
+    {
+      "message": "Registrations closed",
+      "type": "settings_update",
+      "timestamp": "2026-07-14T16:40:52.787Z"
+    },
+    {
+      "message": "WhatsApp link updated",
+      "type": "settings_update",
+      "timestamp": "2026-07-15T05:50:50.435Z"
+    },
+    {
+      "message": "Registrations opened",
+      "timestamp": "2026-07-15T05:50:50.435Z",
+      "type": "settings_update"
+    },
+    {
+      "timestamp": "2026-07-15T06:08:16.144Z",
+      "type": "settings_update",
+      "message": "WhatsApp link updated"
+    },
+    {
+      "message": "Registrations closed",
+      "type": "settings_update",
+      "timestamp": "2026-07-15T06:08:16.144Z"
+    },
+    {
+      "type": "settings_update",
+      "timestamp": "2026-07-15T12:49:09.770Z",
+      "message": "Registrations opened"
+    },
+    {
+      "message": "WhatsApp link updated",
+      "type": "settings_update",
+      "timestamp": "2026-07-15T13:31:49.675Z"
+    },
+    {
+      "type": "settings_update",
+      "message": "Registrations closed",
+      "timestamp": "2026-07-15T13:31:49.675Z"
+    },
+    {
+      "message": "Registrations opened",
+      "timestamp": "2026-07-15T14:54:56.718Z",
+      "type": "settings_update"
+    },
+    {
+      "timestamp": "2026-07-22T09:28:28.427Z",
+      "message": "WhatsApp link updated",
+      "type": "settings_update"
+    },
+    {
+      "message": "Registrations closed",
+      "timestamp": "2026-07-22T09:28:28.427Z",
+      "type": "settings_update"
+    },
+    {
+      "message": "Registrations opened",
+      "timestamp": "2026-07-22T12:41:36.892Z",
+      "type": "settings_update"
+    },
+    {
+      "timestamp": "2026-07-24T21:37:14.232Z",
+      "message": "WhatsApp link updated",
+      "type": "settings_update"
+    },
+    {
+      "message": "Registrations closed",
+      "type": "settings_update",
+      "timestamp": "2026-07-28T11:58:23.306Z"
+    },
+    {
+      "message": "WhatsApp link updated",
+      "type": "settings_update",
+      "timestamp": "2026-08-04T07:24:46.844Z"
+    },
+    {
+      "type": "settings_update",
+      "timestamp": "2026-08-04T07:24:46.845Z",
+      "message": "Registrations opened"
+    },
+    {
+      "type": "settings_update",
+      "message": "Registrations closed",
+      "timestamp": "2026-08-19T08:32:06.699Z"
+    },
+    {
+      "timestamp": "2026-08-27T11:58:03.457Z",
+      "type": "settings_update",
+      "message": "Registrations opened"
+    },
+    {
+      "type": "capacity_update",
+      "timestamp": "2026-08-28T06:33:17.054Z",
+      "message": "Capacity updated to 513"
+    },
+    {
+      "type": "capacity_update",
+      "timestamp": "2026-08-28T06:33:27.471Z",
+      "message": "Capacity updated to 512"
+    },
+    {
+      "message": "Registrations closed",
+      "type": "settings_update",
+      "timestamp": "2026-08-29T10:13:57.835Z"
+    },
+    {
+      "message": "Registrations opened",
+      "timestamp": "2026-09-05T07:51:07.199Z",
+      "type": "settings_update"
+    },
+    {
+      "timestamp": "2026-09-16T06:07:04.667Z",
+      "message": "Registrations closed",
+      "type": "settings_update"
+    },
+    {
+      "message": "Capacity updated to 516",
+      "type": "capacity_update",
+      "timestamp": "2026-09-16T07:18:34.615Z"
+    },
+    {
+      "timestamp": "2026-09-17T06:07:02.588Z",
+      "type": "capacity_update",
+      "message": "Capacity updated to 512"
+    },
+    {
+      "type": "capacity_update",
+      "message": "Capacity updated to 520",
+      "timestamp": "2026-09-17T06:49:58.497Z"
+    }
+  ],
+  "whatsappLink": "",
+  "registrationsOpen": false
+}

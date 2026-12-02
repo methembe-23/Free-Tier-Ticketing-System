@@ -1,0 +1,41 @@
+{
+  "entities": {
+    "ticket": {
+      "title": "Ticket",
+      "description": "Concert gate pass ticket instance representing an attendee registration",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique ticket security code"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Guest email address"
+        },
+        "registeredAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "ISO timestamp of registration"
+        },
+        "checkedIn": {
+          "type": "boolean",
+          "description": "Admission check-in status"
+        },
+        "checkedInAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "ISO timestamp of gate scan"
+        }
+      },
+      "required": ["id", "email", "registeredAt", "checkedIn"]
+    }
+  },
+  "firestore": {
+    "tickets/{ticketId}": {
+      "schema": "ticket",
+      "description": "Collection of all claimed concert tickets and check-in statuses"
+    }
+  }
+}

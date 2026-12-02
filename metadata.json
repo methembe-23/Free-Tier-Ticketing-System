@@ -1,0 +1,6 @@
+{
+  "name": "Unshaken Concert Ticketing",
+  "description": "Concert ticketing system with QR code generation and calendar sync.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
